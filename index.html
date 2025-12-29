@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+                background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+                min-height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+             }
+        .container {
+                width: 100%;
+                max-width: 500px;
+                background-color: white;
+                border-radius: 16px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                overflow: hidden;
+            }
+        .name-group1{
+            margin-bottom: 28px;
+            position: relative;
+           }
+        .name-group2{
+            margin-bottom: 28px;
+            position: relative;
+           }
+
+        .name-control {
+            width: 255%;
+            padding: 14px 16px;
+            font-size: 16px;
+            border: 2px solid #e1e5ee;
+            border-radius: 8px;
+            transition: all 0.3s;
+            outline: none;
+            background-color: #f9fafc;
+            margin-bottom: 28px;
+            position: relative;
+        }
+        .submit-btn{
+            background: green;
+            color: white;
+            border: none;
+            padding: 16px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+            margin-top: 10px;
+            letter-spacing: 0.5px;
+            padding-left: 20px;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <form>
+        <label>First Name</label>
+            <div class="name-group1">
+                <input type="text" placeholder="Your name.." required>
+            </div>
+
+        <label>Last Name</label>
+            <div class="name-group2">
+                <input type="text" placeholder="Your last name.." required>
+            </div>
+
+         <label>Country</label>
+            <div class="name-group">
+                <div class="select-wrapper">
+                    <select id="country" class="name-control" required>
+                        <option value="" disabled selected>Select your country</option>
+                        <option value="Australia" selected>Australia</option>
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                        <option value="Canada">Canada</option>
+                        <option value="New Zealand">New Zealand</option>
+                        <option value="Germany">Germany</option>
+                        <option value="Ghana">Ghana</option>
+                        <option value="France">France</option>
+                        <option value="Japan">Japan</option>
+                    </select>
+                </div>
+             </div>
+        <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+    </div>
+    
+</body>
+</html>
